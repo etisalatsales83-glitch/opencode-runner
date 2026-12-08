@@ -1,0 +1,13 @@
+{
+  "name": "opencode-runner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tiny HTTP runner that executes opencode tasks on its free models",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
